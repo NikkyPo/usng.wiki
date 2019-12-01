@@ -11,17 +11,17 @@ Created top-level folder _usng_map finders_ with all data. The folder structure 
 **Data Preparation**
 All data that is contained within the Iowa map was downloaded off the server and saved into their respective folders. In order to combine this map with the google fusion table on the USNG website, the following was completed:
 1. The fusiontable spreadsheet was downloaded and cleaned:
-   a. In total, there were 490 records that represented areas, cities, counties and fire districts. After review, it was determined that there were unnecessary duplicates within the polygons.
+   1. In total, there were 490 records that represented areas, cities, counties and fire districts. After review, it was determined that there were unnecessary duplicates within the polygons.
       * 210 centerpoints were eliminated
       * Duplicates were removed from: Monroe County, FL, Aransas TX, Calhoun TX, Dare NC, Dukes MA, Fairfax VA.
-   b. The records were divided into two:
+   1. The records were divided into two:
       * Points (69) containing Fire Districts, Cities and Areas
       * Polygons (187) containing Counties and Parishes
       * Total of 256 records
 2. Polygon layer preparation
-   a. Columns were cleaned and duplicate data was removed:
-   b. A US Counties geoJSON dataset was downloaded from: eric.clst.org/tech/usgeojson
+   1. Columns were cleaned and duplicate data was removed:
+   2. A US Counties geoJSON dataset was downloaded from: eric.clst.org/tech/usgeojson
       * This dataset was joined to the polygon spreadsheet and saved as a new geojson layer.
 3. Point layer preparation
-   a. Columns were cleaned and duplicate data was removed. 
-   b. Lat and Long columns were created that contain the centerpoint of each city and/or location based on the description. From this, a new geojson layer was created.
+   1. Columns were cleaned and duplicate data was removed. 
+   2. Lat and Long columns were created that contain the centerpoint of each city and/or location based on the description. From this, a new geojson layer was created.

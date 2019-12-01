@@ -3,13 +3,13 @@
 The following provides a description of steps taken to gather and clean the data before adding it into the original code.
 
 **Folder structure**
-Created top-level folder _usng_map finders_ with all data. The folder structure is the same as the ia.sharedgeo.net/index.html (aka Iowa) map except for the following changes to complete the project. 
-1. In the _data _folder, the original iowa data is stored in its own folder _iowa_. Two other files have been added.
-2. A new folder js was created that contains the javascript for the web map, and another file for the jquery.
+Created top-level folder _usng_map finders_ with all data. The folder structure is the same as the ia.sharedgeo.net/index.html (aka Iowa) map except for the following: 
+1. In the _data _folder, the original iowa data is stored in its own folder _iowa_. Two other geojson files (points and polygons) were added.
+2. A new folder _js_ was created that contains the javascript for the web map, and another file for jquery.
 
 
 **Data Preparation**
-All data that is contained within the Iowa map was downloaded off the server and saved into their respective folders. In order to combine this map with the google fusion table on the USNG website, the following was completed:
+All data that is contained within the Iowa map was downloaded off the server and saved into the same folder structure. In order to combine this map with the google fusion table on the USNG website, the following was completed:
 1. The fusiontable spreadsheet was downloaded and cleaned:
    1. In total, there were 490 records that represented areas, cities, counties and fire districts. After review, it was determined that there were unnecessary duplicates within the polygons.
       * 210 centerpoints were eliminated

@@ -1,6 +1,6 @@
-## USNG map 
+## USNG map preparation
 
-The following provides a description of steps taken to complete the project.
+The following provides a description of steps taken to gather and clean the data before adding it into the original code.
 
 **Folder structure**
 Created top-level folder _usng_map finders_ with all data. The folder structure is the same as the ia.sharedgeo.net/index.html (aka Iowa) map except for the following changes to complete the project. 
